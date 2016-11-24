@@ -1,13 +1,11 @@
 
-# System Test Plan 
-## FILAMENT AND HUMIDITY MONITORING DEVICE 
+# FILAMENT & HUMIDITY MONITORING DEVICE 
 
-
-Group 4 
+Group 4 - 
+Rev 1.0 - 
 November 20, 2016 
-Rev 1.0
-
 
+
 
 ### Objective:
 This document describes the plan for testing the practicum project “Filamint”.  
