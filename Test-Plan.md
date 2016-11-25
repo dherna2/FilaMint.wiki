@@ -94,7 +94,7 @@ Stress Test
 * User constantly checking parameters (Prolong LCD display)
 * Dunk box in 5-gal bucket of water to check air-tightness
 * 3ft drop test on carpet
-* Low battery
+* Dead battery
 * Silica beads change color after saturation
 
 
